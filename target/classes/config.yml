@@ -1,0 +1,19 @@
+messages-prefix: "<aqua><bold>Elytra Race</bold></aqua> <dark_gray>»</dark_gray> "
+default-ring-radius: 3.0
+ring-plane-tolerance: 1.4
+ring-detection-margin: 0.8
+particle-density: 96
+preview-particles-enabled: false
+preview-particle-interval-ticks: 1
+countdown-seconds: 5
+finish-after-flying-through: true
+start-ring-radius: 3.0
+ring-boost-strength: 0.35
+ring-boost-max-speed: 2.35
+ring-boost-lift: 0.03
+checkpoint-item-slot: 4
+checkpoint-item-cooldown-seconds: 3
+infinity-rocket-slot: 0
+isolate-player-visibility: true
+isolate-chat: true
+force-clear-weather: true

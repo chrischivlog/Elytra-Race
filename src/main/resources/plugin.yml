@@ -1,0 +1,24 @@
+name: ElytraRace
+version: '1.0.0'
+main: de.elytrarace.ElytraRacePlugin
+api-version: '26.1'
+author: Codex
+description: Elytra Race minigame for PaperMC.
+commands:
+  elytrarace:
+    description: Manage and play Elytra Race arenas.
+    usage: /elytrarace help
+    aliases: [erace]
+  stats:
+    description: Show game-specific stats.
+    usage: /stats elytrarace [spieler]|top <arena>
+permissions:
+  elytrarace.play:
+    description: Allows joining Elytra Race arenas.
+    default: true
+  elytrarace.start:
+    description: Allows starting the current Elytra Race session.
+    default: op
+  elytrarace.admin:
+    description: Allows configuring and controlling Elytra Race arenas.
+    default: op
